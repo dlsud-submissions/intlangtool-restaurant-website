@@ -14,8 +14,8 @@
         <ul>
           <li><a href="#home">Home</a></li>
           <li><a href="#menu">Menu</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#contact">Contacts</a></li>
         </ul>
       </nav>
     </head>
@@ -204,7 +204,7 @@
         </section>
       </section>
 
-      <section class="about" id="about">
+      <section class="about-us-container" id="about">
         <h2>About Us</h2>
         <p>Rooted in the Rocks, Inspired by the Waves</p>
 
@@ -217,7 +217,34 @@
           So come on in, pull up a seat close to the hearth, and join the colony!</p>
       </section>
 
+      <section class="contacts-container">
+        <h2>Contact Us</h2>
 
+        <form action="" class="contacts-form">
+          <label for="name">Full Name: </label>
+          <input type="text" name="name" placeholder="John Doe">
+
+          <br>
+
+          <label for="email">Email Address: </label>
+          <input type="email" name="email" placeholder="john.doe@gmail.com">
+
+          <br>
+
+          <label for="feedback-type">What's on your mind?</label>
+          <select name="feedback-type" id="feedback-type">
+            <option value="general-inquiry">General Inquiry</option>
+            <option value="catering">Catering & Private Pod Parties</option>
+            <option value="feedback">Feedback on the Grub</option>
+            <option value="other">Other</option>
+          </select>
+
+          <br>
+
+          <label for="feedback-details">Feedback:</label> <br>
+          <textarea name="feedback-details" id="feedback-details"></textarea>
+        </form>
+      </section>
     </main>
   </body>
 </html>
